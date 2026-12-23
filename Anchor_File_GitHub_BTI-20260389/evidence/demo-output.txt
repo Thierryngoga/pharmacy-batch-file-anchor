@@ -1,0 +1,35 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+Offline sandbox: network interface enumeration unavailable; no network transport used.
+generating Ed25519 keypair...
+to get started, enter:
+
+	jsipfs cat /ipfs/QmRaaUwTNfwgFZpeUy8qrZwrp2dY4kCKmmB5xEqvH3vtD1/readme
+
+IPFS local node version: 0.18.1
+IPFS mode: isolated local repository; networking and external preloading disabled
+Plain ADD CID: bafkreig6n4hk23uuqj5zz2t2i45itx37kq7wkvyyh3q2snze3fy3ormovq
+Plain SHA-256: 0xde6f0ead6e94827b9cea7a473a89df7f543f6557183ee1a93724d971b7458eac
+Plain bytes: 317 pinned: true
+Encrypted ADD CID: bafkreihlinyxwtj6vyiakhcpwkmsqhcsuecl3bdol6tpmoqrzuyeuolv3i
+Encrypted SHA-256: 0xeb43717b4d3eae10051c4fb299281c52a104bd846e5fa6f63a11cd304a3975da
+Encrypted bytes: 349 pinned: true
+IPFS local repository reopened for retrieval
+Network: hardhat chain ID: 31337
+Registry: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Deployment tx: 0x8d02bcdc33aa1bcfaac27b601c6d61ff77f12d422fd1238310656aa703cb2a99 block: 1
+Issuer authorization tx: 0x2bb0129fa5e9fabf2f1e48a6ff9497e2cac19b9a4df8fab0ba8261ac436d51f4
+Plain ANCHOR TX: 0xe2cd203ee4957e02a2a6476b3a2af3f232af25e60230f38e41e1d0e94c0ccce0
+Record ID: 0x5b88a2535378fe3c5f52b358416cfc3538d78d86485ede1059c31fd6a0af2c7c block: 3 gas: 188790
+Read-back CID: bafkreig6n4hk23uuqj5zz2t2i45itx37kq7wkvyyh3q2snze3fy3ormovq
+Read-back hash: 0xde6f0ead6e94827b9cea7a473a89df7f543f6557183ee1a93724d971b7458eac
+Plain DOWNLOADED SHA-256: 0xde6f0ead6e94827b9cea7a473a89df7f543f6557183ee1a93724d971b7458eac verified: true
+Plain tampered hash: 0x1d26899214e9c31bc70d36435b5f5a465f8ffa07d1226e15d8aab8736aa7baa0 verification: false
+Encrypted ANCHOR TX: 0xb7864401b9f3395edb351374f9f92b3b4f4fe1ea27835cdfee580be3ee42c5c4
+Record ID: 0xb5ac29b28ef91e13054eb552216fd24e966285511ac1cac5df81b5ceae4456dc block: 4 gas: 188790
+Read-back CID: bafkreihlinyxwtj6vyiakhcpwkmsqhcsuecl3bdol6tpmoqrzuyeuolv3i
+Read-back hash: 0xeb43717b4d3eae10051c4fb299281c52a104bd846e5fa6f63a11cd304a3975da
+Encrypted DOWNLOADED SHA-256: 0xeb43717b4d3eae10051c4fb299281c52a104bd846e5fa6f63a11cd304a3975da verified: true
+Encrypted tampered hash: 0xaa44b52b832b3577b214bcd13b6e974af61562603c4df106c789bb29c0bfea3d verification: false
+Decryption with correct key: PASS; wrong key: REJECTED; changed ciphertext: REJECTED
+Decrypted SHA-256: 0xde6f0ead6e94827b9cea7a473a89df7f543f6557183ee1a93724d971b7458eac
+ALL CHECKS PASSED. Key was never printed or saved.

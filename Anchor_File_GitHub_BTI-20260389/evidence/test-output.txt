@@ -1,0 +1,43 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+
+  PharmacyBatchRegistry
+    Access control
+      ✔ initializes owner and no authorized issuers
+      ✔ owner adds issuer and emits IssuerAdded
+      ✔ rejects non-owner addIssuer
+      ✔ rejects zero issuer
+      ✔ rejects duplicate issuer
+      ✔ owner removes issuer and emits IssuerRemoved (41ms)
+      ✔ rejects non-owner removeIssuer
+      ✔ rejects removal of unknown issuer
+      ✔ rejects issuance by non-issuer
+      ✔ rejects issuance after removal
+      ✔ allows owner to reauthorize removed issuer
+    Issuance and verification
+      ✔ issues and stores all fields; emits RecordIssued
+      ✔ rejects an empty CID
+      ✔ rejects reading an unknown anchor
+      ✔ rejects zero record id
+      ✔ rejects zero document hash
+      ✔ rejects zero batch code
+      ✔ rejects expired issuance
+      ✔ rejects duplicate id without overwriting
+      ✔ public verifies correct hash
+      ✔ wrong hash returns false
+      ✔ unknown id returns false including zero hash
+      ✔ expired batch returns false at expiry boundary
+      ✔ previously issued records remain valid after issuer removal until revoked or expired
+    Revocation
+      ✔ original issuer revokes, emits RecordRevoked, preserves record
+      ✔ owner revokes after issuer removal
+      ✔ rejects public revocation
+      ✔ rejects unrelated authorized issuer revocation
+      ✔ rejects removed original issuer revocation
+      ✔ rejects unknown record revocation
+      ✔ rejects double revocation
+      ✔ rejects reissue of revoked record id
+
+
+  32 passing (1s)
+

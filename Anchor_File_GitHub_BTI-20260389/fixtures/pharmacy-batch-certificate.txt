@@ -1,0 +1,7 @@
+PHARMACY BATCH CERTIFICATE - FICTIONAL TRAINING DOCUMENT
+Record: PHARMACY-BATCH-001
+Product: Example laboratory sample (not a real medicine)
+Batch: LOT-2026-001
+Issuer: Demo Pharmacy Quality Department
+Purpose: Demonstrate SHA-256 integrity and IPFS anchoring.
+No real personal, patient, or manufacturer information.

@@ -1,0 +1,48 @@
+{
+  "ipfsVersion": "0.18.1",
+  "network": "hardhat",
+  "chainId": "31337",
+  "registry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "issuer": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "deployment": "0x8d02bcdc33aa1bcfaac27b601c6d61ff77f12d422fd1238310656aa703cb2a99",
+  "deploymentBlock": 1,
+  "authorization": "0x2bb0129fa5e9fabf2f1e48a6ff9497e2cac19b9a4df8fab0ba8261ac436d51f4",
+  "results": [
+    {
+      "label": "Plain",
+      "id": "0x5b88a2535378fe3c5f52b358416cfc3538d78d86485ede1059c31fd6a0af2c7c",
+      "cid": "bafkreig6n4hk23uuqj5zz2t2i45itx37kq7wkvyyh3q2snze3fy3ormovq",
+      "hash": "0xde6f0ead6e94827b9cea7a473a89df7f543f6557183ee1a93724d971b7458eac",
+      "size": 317,
+      "pinned": true,
+      "tx": "0xe2cd203ee4957e02a2a6476b3a2af3f232af25e60230f38e41e1d0e94c0ccce0",
+      "block": 3,
+      "gas": "188790",
+      "retrievedHash": "0xde6f0ead6e94827b9cea7a473a89df7f543f6557183ee1a93724d971b7458eac",
+      "verified": true,
+      "tamperedHash": "0x1d26899214e9c31bc70d36435b5f5a465f8ffa07d1226e15d8aab8736aa7baa0",
+      "tamperVerified": false,
+      "decryption": null
+    },
+    {
+      "label": "Encrypted",
+      "id": "0xb5ac29b28ef91e13054eb552216fd24e966285511ac1cac5df81b5ceae4456dc",
+      "cid": "bafkreihlinyxwtj6vyiakhcpwkmsqhcsuecl3bdol6tpmoqrzuyeuolv3i",
+      "hash": "0xeb43717b4d3eae10051c4fb299281c52a104bd846e5fa6f63a11cd304a3975da",
+      "size": 349,
+      "pinned": true,
+      "tx": "0xb7864401b9f3395edb351374f9f92b3b4f4fe1ea27835cdfee580be3ee42c5c4",
+      "block": 4,
+      "gas": "188790",
+      "retrievedHash": "0xeb43717b4d3eae10051c4fb299281c52a104bd846e5fa6f63a11cd304a3975da",
+      "verified": true,
+      "tamperedHash": "0xaa44b52b832b3577b214bcd13b6e974af61562603c4df106c789bb29c0bfea3d",
+      "tamperVerified": false,
+      "decryption": "PASS"
+    }
+  ],
+  "decryptedHash": "0xde6f0ead6e94827b9cea7a473a89df7f543f6557183ee1a93724d971b7458eac",
+  "wrongKeyRejected": true,
+  "alteredCiphertextRejected": true
+}

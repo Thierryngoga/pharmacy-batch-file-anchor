@@ -1,0 +1,23 @@
+{
+  "name": "pharmacy-batch-file-anchor",
+  "version": "1.0.0",
+  "description": "Assignment 2.6 IPFS file anchoring",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "coverage": "hardhat coverage",
+    "demo": "hardhat run scripts/demo.cjs"
+  },
+  "keywords": [],
+  "author": "Thierry Ngoga (BTI-20260389)",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "ethers": "6.17.0",
+    "hardhat": "2.26.3",
+    "ipfs-core": "0.18.1",
+    "solc": "0.8.20",
+    "solidity-coverage": "0.8.16"
+  }
+}
